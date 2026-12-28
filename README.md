@@ -2,7 +2,7 @@
 
 Dependency-light, real pixel math — filters, auto levels, background removal, crop, rotate, flip — for PNG and JPEG. No AI/ML, no third-party API calls.
 
-Made by [Fish Gang Co.](https://fish-gang.netlify.app/Company).
+Made by [Fish Gang Co.](https://fish-gang.netlify.app/Company) (Chirag Shylendra).
 
 ## Layout
 
